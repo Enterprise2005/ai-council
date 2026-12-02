@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.runtime/
+runs/
+settings.json
+settings.json.lock
+chats/
+
+# Local credentials, diagnostics and test scratch
+.env
+.env.*
+*.log
+.test-temp*/
+
+# Local development artifacts
+experiments/
+docs/
